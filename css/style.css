@@ -1,0 +1,326 @@
+/* ==== GLOBAL ==== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color:#F1E9E7;
+    color: #010000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 10px 20px;
+    background-color: #839cca;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #14222e;
+}
+
+/* ==== HEADER ==== */
+header {
+    width: 100%;
+    background-color:#6DD9F5;
+    color: white;
+    padding: 15px 0;
+}
+
+.header-flex,
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.liste ul {
+    list-style: none;
+    display: flex;
+}
+
+.liste a,
+.logo {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* ==== BANNIERE ==== */
+.banniere,
+.banniere2 {
+    width: 100%;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banniere {
+    background-image: url("../img/baniere-accueil.png");
+}
+
+.banniere2 {
+    background-image: url("../img/image2.jpg");
+}
+
+#banierenousjoindre {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.banniere-contenu {
+    text-align: center;
+    padding: 20px 40px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* ==== SECTION QUI ==== */
+.section-qui {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 60px 0;
+}
+
+.video-qui video {
+    width: 600px;
+    border-radius: 10px;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    width: 100%;
+    background-color:#6DD9F5;
+    color: white;
+    padding: 15px 0;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer a {
+    color: hsl(0, 16%, 96%);
+    text-decoration: none;
+}
+
+/* ==== NOUVELLES ==== */
+.carte-nouvelle {
+    display: flex;
+    align-items: flex-start;
+    background-color: hsl(0, 5%, 96%);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.carte-nouvelle img {
+    width: 25%;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.texte-nouvelle {
+    width: 75%;
+}
+
+.texte-nouvelle h3 {
+    margin-top: 0;
+}
+
+/* ==== CONTACT ==== */
+.contact-banniere {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.contact-banniere .banniere-contenu p {
+    margin: 5px 0;
+    font-size: 1.2rem;
+}
+
+.contact-map {
+    margin: 40px 0;
+}
+
+/* ==== ARTICLE ==== */
+.article-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 40px;
+}
+
+.article-contenu {
+    width: 65%;
+}
+
+.sidebar {
+    width: 30%;
+    margin-left: 40px;
+}
+
+/* ==== FIL D’ARIANE  ==== */
+.fil-ariane {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+    display: flex;
+    align-items: center;
+}
+
+.fil-ariane li {
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.fil-ariane li::after {
+    content: "/";
+    margin-left: 10px;
+}
+
+
+
+.fil-ariane a {
+    color: #000;
+    text-decoration: none;
+}
+
+.fil-ariane a:hover {
+    text-decoration: underline;
+}
+
+.date-article {
+    font-style: italic;
+    margin-top: -10px;
+}
+
+.mots-cles {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+.mots-cles li {
+    background-color: hsla(45, 17%, 81%, 0.357);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.article-contenu p {
+    margin-bottom: 20px;
+}
+
+.commentaires p {
+    background-color: #eee;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 4px solid #6DD9F5;
+}
+
+.sidebar .bloc-sidebar {
+    background-color: #dcdcdc8d;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #000;
+}
+
+.sidebar a:hover {
+    color: #eeece5;
+}
+
+.btn-sidebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+/* ==== PRODUITS ==== */
+.grille-produits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.carte-produit {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px;
+    width: 30%;
+}
+
+.carte-produit img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.carte-produit h3 {
+    margin-top: 15px;
+}
+
+.carte-produit p {
+    margin: 15px 0;
+}
+
+/* ==== TABLE ==== */
+.img-article {
+    width: 100%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.table-produit {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-produit th,
+.table-produit td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.table-produit th {
+    background-color: #6DD9F5;
+    color: white;
+    font-weight: bold;
+}
